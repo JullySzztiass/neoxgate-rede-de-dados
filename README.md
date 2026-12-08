@@ -16,7 +16,7 @@ Projeto final de Redes de Computadores · parceria SENAI e CTI · Tutoria 2026
 
 ## O que é este projeto
 
-A CTI propôs reproduzir o ambiente de uma empresa real: uma **matriz** e uma **filial** ligadas por VPN, um banco de dados na **nuvem**, redes segmentadas por VLAN, **sensores IoT** que detectam acesso indevido e **monitoramento** centralizado. O foco é como a aplicação é acessada, por quem e com que proteções, não o design dela.
+A CTI propôs reproduzir o ambiente de uma empresa real: uma **matriz** e uma **filial** ligadas por VPN, um banco de dados na **nuvem**, redes segmentadas por VLAN, **sensores IoT** que detectam acesso indevido e **monitoramento** centralizado. O foco é como a aplicação é acessada, por quem e com que proteções.
 
 Este repositório é a documentação técnica da solução da equipe **NeoxGate**: o que foi pedido, o que construímos e o que ainda falta.
 
