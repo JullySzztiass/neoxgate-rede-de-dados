@@ -1,0 +1,10 @@
+# Nunca versionar segredos
+*.env
+*.pem
+*.key
+*.ovpn
+*.conf.bak
+config.php
+*running-config*
+*.psk
+secrets/
