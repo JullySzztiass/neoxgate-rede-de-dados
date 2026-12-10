@@ -32,7 +32,7 @@ Este repositório é a documentação técnica da solução da equipe **NeoxGate
 </p>
 
 <p align="center">
-  <img src="./imagens/diagrama-prototipo-matriz.jpg" alt="Diagrama Final neoxGate" width="100%" />
+  <img src="./docs/img/ee88a100-cc3b-4115-994e-ae10935c639e.webp" alt="Diagrama Final neoxGate" width="100%" />
   <br><sub>Diagrama Final neoxGate (referência inicial; o ambiente implantado segue os documentos abaixo)</sub>
 </p>
 
