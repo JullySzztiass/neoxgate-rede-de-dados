@@ -1,4 +1,4 @@
-# 2. Topologia e endereçamento
+# 2. Endereçamento
 
 [← Voltar ao README](../README.md)
 
