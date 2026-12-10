@@ -2,25 +2,6 @@
 
 [← Voltar ao README](../README.md)
 
-## Fluxo dos dados
-
-O sensor nunca fala direto com o Zabbix. Os dados seguem dois caminhos independentes até o servidor:
-
-```mermaid
-flowchart LR
-  subgraph V10["VLAN 10 · IoT"]
-    E["Emulador<br/>leituras a cada 5 s"]
-    RS1["rsyslog do IoT"]
-  end
-  subgraph V3["VLAN 3 · SRV-LINUX"]
-    MQ["Mosquitto<br/>1883/TCP"]
-    BR["Ponte mqtt2zabbix"]
-    RS2["rsyslog central<br/>514"]
-    Z["Zabbix server"]
-  end
-  E -->|MQTT| MQ --> BR -->|10051| Z
-  E -.->|linha ALARME| RS1 -->|syslog| RS2 --> Z
-```
 
 ## Sensores e alarme
 
