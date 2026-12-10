@@ -50,7 +50,7 @@ flowchart TB
 | SRV-WIN | Windows Server 2025 | 2 vCPU, 6 GB, 90 GB Thin | Active Directory e DNS do domínio |
 | SRV-LINUX | Debian 12 | 2 GB | Aplicação, banco local de apoio, MQTT, syslog e Zabbix |
 | IoT1 | Debian 12 | 2 vCPU, 2 GB, 8 GB | Emulador do sensor |
-| IoT2 | Debian 12 | Sem registro | Segundo sensor da matriz, na mesma VLAN do IoT1, com a mesma configuração e identidade própria |
+| IoT2 | Debian 12 | 2 vCPU, 2 GB, 8 GB | Segundo sensor da matriz, na mesma VLAN do IoT1, com a mesma configuração e identidade própria |
 
 **Migração Thick → Thin.** O disco do Windows foi exportado e importado com `ovftool`, porque o export pelo navegador estourava o tempo. A operação liberou cerca de 65 GB, e a integridade foi validada após a migração.
 
