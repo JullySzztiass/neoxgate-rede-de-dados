@@ -43,9 +43,9 @@ Este repositório é a documentação técnica da solução da equipe **NeoxGate
 | Servidor, ESXi e AD | ✅ Concluído | 3 VMs no ar, domínio `ad.neoxgate.lab`, RDP restrito à TI |
 | Aplicação e banco na AWS | ✅ Concluído | Cadastro de clientes com login próprio, RDS MariaDB privado com TLS |
 | Monitoramento | ✅ Concluído | Zabbix, Grafana, syslog central e alertas por e-mail |
-| IoT | 🟡 Em andamento | Matriz e filial funcionando; falta subir a VM da filial |
-| Rede e VPN | 🟡 Em andamento | VPN entre firewalls ativa; falta o firewall do meio e o anel |
-| Filial | 🟡 Em andamento | VLANs, SSH e VPN prontos; falta a navegação pela matriz |
+| IoT | ✅ Concluído | Matriz e filial funcionando; |
+| Rede e VPN | ✅ Concluído | VPN entre firewalls ativa; |
+| Filial e Matriz | ✅ Concluído | VLANs, SSH e VPN prontos; |
 
 O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requisitos.md).
 
