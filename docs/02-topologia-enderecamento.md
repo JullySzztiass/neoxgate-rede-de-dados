@@ -42,12 +42,14 @@ Os gateways das VLANs ficam no firewall da matriz.
 
 | Túnel | Faixa | Pontas |
 |---|---|---|
-| Filial ↔ Meio | `172.31.0.0/30` | meio `.1`, filial `.2` |
-| Meio ↔ Matriz | `172.31.0.12/30` | meio `.13`, matriz `.14` (proposta, depende de aprovação do grupo) |
-| Matriz ↔ Nuvem | `169.254.10.0/30` e `169.254.10.4/30` | Faixas exigidas pela AWS |
-| Filial ↔ Nuvem | `169.254.11.0/30` e `169.254.11.4/30` | Faixas exigidas pela AWS |
+| VPN-FIL-MEIO (`VPN-FIL-MEIO`) | `172.31.0.8/30` | meio `.9`, filial `.10` |
+| VPN-MTZ-MEIO (`VPN-MTZ-MEIO`) | `172.31.0.12/30` | meio `.13`, matriz `.14` |
+| VPN-MTZ-NUVEM (`VPN-MTZ-NUVEM`) | `172.31.0.4/30` | matriz e nuvem |
+| VPN-FIL-NUVEM (`VPN-FIL-NUVEM`) | `172.31.0.8/30` | filial e nuvem |
+| Matriz ↔ Nuvem (AWS) | `169.254.10.0/30` e `169.254.10.4/30` | Faixas exigidas pela AWS |
+| Filial ↔ Nuvem (AWS) | `169.254.11.0/30` e `169.254.11.4/30` | Faixas exigidas pela AWS |
 
-Os firewalls se encontram na rede do laboratório `172.16.31.0/24`, com endereços por DHCP. Os detalhes do anel estão em [Rede e VPN](06-rede-vpn.md).
+Os três firewalls estão ligados à rede do laboratório chamada **rede da escola**, anteriormente referida como `lan2` ou **WAN**. Essa rede usa `172.16.31.0/24` e recebe os endereços dos firewalls por DHCP. Os túneis entre filial/meio e matriz/meio saem pela lan2/rede da escola. Os detalhes do anel estão em [Rede e VPN](06-rede-vpn.md).
 
 ## Quem acessa quem
 

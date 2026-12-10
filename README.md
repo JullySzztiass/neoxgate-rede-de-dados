@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/static/v1?label=VPN&message=anel%20redundante&color=blue&style=for-the-badge"/>
   <img src="https://img.shields.io/static/v1?label=Cloud&message=AWS&color=orange&style=for-the-badge&logo=amazonaws"/>
   <img src="https://img.shields.io/static/v1?label=IoT&message=Dispositivo%20Emulado&color=green&style=for-the-badge"/>
-  <img src="https://img.shields.io/static/v1?label=Monitoramento&message=Zabbix&color=darkred&style=for-the-badge"/>
+  <img src="https://img.shields.io/static/v1?label=Monitoramento&message=Zabbiz&color=darkred&style=for-the-badge"/>
   <img src="https://img.shields.io/static/v1?label=License&message=MIT&color=green&style=for-the-badge"/>
   <img src="https://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&color=RED&style=for-the-badge"/>
 </p>
@@ -20,7 +20,7 @@
 
 ## O que é este projeto
 
-A CTI propôs reproduzir o ambiente de uma empresa real: uma **matriz** e uma **filial** ligadas por VPN, um banco de dados na **nuvem**, redes segmentadas por VLAN, **sensores IoT** que detectam movimento, luz e presença, além de monitoramento centralizado. A solução cobre aplicação, banco, infraestrutura, segurança e resiliência.
+A CTI propôs reproduzir o ambiente de uma empresa real: uma **matriz** e uma **filial** ligadas por VPN, um banco de dados na **nuvem**, redes segmentadas por VLAN, **sensores IoT** que detectam movimento, luminosidade e distância, e monitoramento centralizado.
 
 Este repositório é a documentação técnica da solução da equipe **NeoxGate**.
 
@@ -43,9 +43,9 @@ Este repositório é a documentação técnica da solução da equipe **NeoxGate
 | Servidor, ESXi e AD | ✅ Concluído | 3 VMs no ar, domínio `ad.neoxgate.lab`, RDP restrito à TI |
 | Aplicação e banco na AWS | ✅ Concluído | Cadastro de clientes com login próprio, RDS MariaDB privado com TLS |
 | Monitoramento | ✅ Concluído | Zabbix, Grafana, syslog central e alertas por e-mail |
-| IoT | ✅ Concluído | Matriz e filial funcionando; |
-| Rede e VPN | ✅ Concluído | VPN entre firewalls ativa; |
-| Filial e Matriz | ✅ Concluído | VLANs, SSH e VPN prontos; |
+| IoT | ✅ Concluído | Matriz e filial funcionando |
+| Rede e VPN | ✅ Concluído | Anel com filial, meio em trânsito e matriz ativo |
+| Filial e Matriz | ✅ Concluído | VLANs, SSH e VPN prontos |
 
 O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requisitos.md).
 
@@ -63,7 +63,7 @@ O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requ
 
 ## Tecnologias
 
-`VMware ESXi 8` · `Windows Server 2025` · `Debian 12` · `Active Directory` · `Apache + PHP` · `MariaDB` · `AWS RDS + CloudFormation` · `Mosquitto (MQTT)` · `rsyslog` · `Zabbix 7.0` · `Grafana` · `FortiGate` · `Cisco IOS`
+`VMware ESXi 8` · `Windows Server 2025` · `Debian 12` · `Active Directory` · `Apache + PHP` · `MariaDB` · `AWS RDS + CloudFormation` · `Mosquitto (MQTT)` · `rsyslog` · `Zabbix 7.0` · `FortiGate` · `FortiGate VM` · `Cisco 2960` · `VPN IPsec`
 
 ## Equipe
 
