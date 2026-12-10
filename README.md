@@ -2,13 +2,17 @@
 
 # NeoxGate · Rede de Dados
 
-**Infraestrutura corporativa com matriz, filial e nuvem, do servidor ao alarme.**
-Projeto final de Redes de Computadores · parceria SENAI e CTI · Tutoria 2026
+<p align="center"><strong>Tutoria 2026 · SENAI × CTI</strong></p>
 
-![status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
-![cloud](https://img.shields.io/badge/cloud-AWS%20RDS-orange)
-![firewall](https://img.shields.io/badge/firewall-FortiGate-red)
-![monitoramento](https://img.shields.io/badge/monitoramento-Zabbix%20%2B%20Grafana-blue)
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=Firewall&message=seguranca&color=red&style=for-the-badge"/>
+  <img src="https://img.shields.io/static/v1?label=VPN&message=anel%20redundante&color=blue&style=for-the-badge"/>
+  <img src="https://img.shields.io/static/v1?label=Cloud&message=AWS&color=orange&style=for-the-badge&logo=amazonaws"/>
+  <img src="https://img.shields.io/static/v1?label=IoT&message=Dispositivo%20Emulado&color=green&style=for-the-badge"/>
+  <img src="https://img.shields.io/static/v1?label=Monitoramento&message=Zabbix&color=darkred&style=for-the-badge"/>
+  <img src="https://img.shields.io/static/v1?label=License&message=MIT&color=green&style=for-the-badge"/>
+  <img src="https://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&color=RED&style=for-the-badge"/>
+</p>
 
 </div>
 
