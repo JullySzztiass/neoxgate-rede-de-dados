@@ -49,7 +49,7 @@ Os gateways das VLANs ficam no firewall da matriz.
 | Matriz ↔ Nuvem (AWS) | `169.254.10.0/30` e `169.254.10.4/30` | Faixas exigidas pela AWS |
 | Filial ↔ Nuvem (AWS) | `169.254.11.0/30` e `169.254.11.4/30` | Faixas exigidas pela AWS |
 
-Os três firewalls estão ligados à rede do laboratório chamada **rede da escola**, anteriormente referida como `lan2` ou **WAN**. Essa rede usa `172.16.31.0/24` e recebe os endereços dos firewalls por DHCP. Os túneis entre filial/meio e matriz/meio saem pela lan2/rede da escola. Os detalhes do anel estão em [Rede e VPN](06-rede-vpn.md).
+Os três firewalls estão ligados à rede local do laboratório, pela interface `lan2` (anteriormente referida como WAN). Essa rede usa `172.16.31.0/24` e recebe os endereços dos firewalls por DHCP. Os túneis entre filial/meio e matriz/meio saem pela `lan2`/rede local. Os detalhes do anel estão em [Rede e VPN](06-rede-vpn.md).
 
 ## Quem acessa quem
 

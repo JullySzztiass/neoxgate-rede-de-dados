@@ -48,11 +48,11 @@ flowchart LR
   N -->|VPN-FIL-NUVEM 172.31.0.8/30| F
 ```
 
-A navegação da filial sai pelo anel: `VPN-FIL-MEIO`, passa pelo meio e usa `VPN-MTZ-MEIO` até a matriz. A saída de internet da matriz ocorre pela **lan2 da matriz**, também chamada **rede da escola** — não pela antiga denominação WAN. Portanto, a filial atravessa o meio e sai pela lan2/rede da escola da matriz com NAT.
+A navegação da filial sai pelo anel: `VPN-FIL-MEIO`, passa pelo meio e usa `VPN-MTZ-MEIO` até a matriz. A saída de internet da matriz ocorre pela interface `lan2` da matriz, conectada à rede local. Portanto, a filial atravessa o meio e sai pela `lan2`/rede local da matriz com NAT.
 
-### Rede da escola / lan2
+### Rede local / lan2
 
-A lan2 da matriz, do meio e da filial é uma única rede física do laboratório: `172.16.31.0/24`. Ela foi renomeada de **WAN** para **rede da escola**, pois a interface vista no projeto é a lan2. Os firewalls recebem os endereços dessa rede por DHCP, e os túneis com o firewall do meio usam essa interface.
+A interface `lan2` da matriz, do meio e da filial está conectada à rede local do laboratório `172.16.31.0/24`. Os firewalls recebem os endereços dessa rede por DHCP, e os túneis com o firewall do meio usam essa interface.
 
 ### Limitação do laboratório
 
@@ -62,7 +62,7 @@ Na validação do túnel matriz–meio, o meio descartava o IKE com `no policy c
 
 ### Endereços por DHCP
 
-Os túneis apontam para `remote-gw` fixo, mas os IPs da lan2/rede da escola vêm de DHCP. Se um mudar, o túnel cai. A correção é pedir à CTI uma reserva de DHCP.
+Os túneis apontam para `remote-gw` fixo, mas os IPs da `lan2`/rede local vêm de DHCP. Se um mudar, o túnel cai. A correção é pedir à CTI uma reserva de DHCP.
 
 ## Boas práticas de operação
 
