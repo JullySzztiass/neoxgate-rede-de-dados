@@ -16,7 +16,7 @@ Projeto final de Redes de Computadores · parceria SENAI e CTI · Tutoria 2026
 
 ## O que é este projeto
 
-A CTI propôs reproduzir o ambiente de uma empresa real: uma **matriz** e uma **filial** ligadas por VPN, um banco de dados na **nuvem**, redes segmentadas por VLAN, **sensores IoT** que detectam acesso indevido e **monitoramento** centralizado. O foco é como a aplicação é acessada, por quem e com que proteções.
+A CTI propôs reproduzir o ambiente de uma empresa real: uma **matriz** e uma **filial** ligadas por VPN, um banco de dados na **nuvem**, redes segmentadas por VLAN, **sensores IoT** que detectam movimento, luz e presença, além de monitoramento centralizado. A solução cobre aplicação, banco, infraestrutura, segurança e resiliência.
 
 Este repositório é a documentação técnica da solução da equipe **NeoxGate**.
 
@@ -66,11 +66,10 @@ O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requ
 | 5 | [Monitoramento e IoT](docs/05-monitoramento-iot.md) | Zabbix, Grafana, syslog, sensores e alarmes |
 | 6 | [Rede e VPN](docs/06-rede-vpn.md) | Switch, firewalls FortiGate e o anel de túneis |
 | 7 | [Segurança](docs/07-seguranca.md) | Controles aplicados e limitações conhecidas |
-| 8 | [Pendências](docs/08-pendencias.md) | O que falta para a entrega |
 
 ## Tecnologias
 
-`VMware ESXi 8` · `Windows Server 2025` · `Debian 12` · `Active Directory` · `Apache + PHP` · `MariaDB` · `AWS RDS + CloudFormation` · `Mosquitto (MQTT)` · `rsyslog` · `Zabbix 7.0` · `Grafana` · `FortiGate` · `Cisco Catalyst 2960S`
+`VMware ESXi 8` · `Windows Server 2025` · `Debian 12` · `Active Directory` · `Apache + PHP` · `MariaDB` · `AWS RDS + CloudFormation` · `Mosquitto (MQTT)` · `rsyslog` · `Zabbix 7.0` · `Grafana` · `FortiGate` · `Cisco IOS`
 
 ## Equipe
 
