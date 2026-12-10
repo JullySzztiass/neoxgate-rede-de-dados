@@ -24,27 +24,17 @@ A CTI propôs reproduzir o ambiente de uma empresa real: uma **matriz** e uma **
 
 Este repositório é a documentação técnica da solução da equipe **NeoxGate**.
 
-## Visão geral
+## Arquitetura
 
-```mermaid
-flowchart LR
-  subgraph F["Filial · 10.1.0.0/16"]
-    FPC["PCs · DHCP"]
-    FIOT["IoT3 · 10.1.10.10"]
-  end
-  subgraph M["Matriz · 10.0.0.0/16"]
-    SRV["VLAN 3 · Servidores<br/>Windows .10 · Linux .20"]
-    COL["VLAN 5 · Colaboradores"]
-    TI["VLAN 8 · TI"]
-    IOT["VLAN 10 · IoT"]
-  end
-  MEIO{{"Firewall do meio"}}
-  AWS[("AWS · RDS MariaDB<br/>10.1.1.0/24")]
-  F <-->|VPN| MEIO
-  MEIO <-->|VPN| M
-  M <-->|VPN| AWS
-  F <-->|VPN| AWS
-```
+<p align="center">
+  <img src="./imagens/topologia-inicial-cti.png" alt="Topologia inicial do projeto, definida pela CTI" width="100%" />
+  <br><sub>Topologia solicitada pela CTI</sub>
+</p>
+
+<p align="center">
+  <img src="./imagens/diagrama-prototipo-matriz.jpg" alt="Diagrama Final neoxGate" width="100%" />
+  <br><sub>Diagrama Final neoxGate (referência inicial; o ambiente implantado segue os documentos abaixo)</sub>
+</p>
 
 ## Situação atual
 
