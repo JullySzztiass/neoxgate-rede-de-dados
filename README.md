@@ -69,38 +69,49 @@ O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requ
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="180">
-      <a href="https://github.com/JullySzztiass"><img src="https://github.com/JullySzztiass.png" width="100" height="100" alt="Jully Ferrari"/></a><br />
-      <b>Jully Ferrari</b><br />
+    <td align="center" valign="top" width="110">
+      <a href="https://github.com/JullySzztiass"><img src="https://github.com/JullySzztiass.png" width="80" height="80" alt="Jully Ferrari"/></a><br />
+      <sub><b>Jully Ferrari</b></sub><br />
       <sub>Documentação</sub><br />
-      <a href="https://github.com/JullySzztiass"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/jullyzzsitas/"><sub>LinkedIn</sub></a>
+      <a href="https://github.com/JullySzztiass"><sub>GitHub</sub></a><br />
+      <a href="https://www.linkedin.com/in/jullyzzsitas/"><sub>LinkedIn</sub></a>
     </td>
-    <td align="center" valign="top" width="180">
-      <a href="https://github.com/Dedenyee"><img src="https://github.com/Dedenyee.png" width="100" height="100" alt="Vinícius"/></a><br />
-      <b>Vinícius</b><br />
+    <td align="center" valign="top" width="110">
+      <a href="https://github.com/Dedenyee"><img src="https://github.com/Dedenyee.png" width="80" height="80" alt="Vinícius"/></a><br />
+      <sub><b>Vinícius</b></sub><br />
       <sub>Servidor</sub><br />
-      <a href="https://github.com/Dedenyee"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/vin%C3%ADcius-christovam/"><sub>LinkedIn</sub></a>
+      <a href="https://github.com/Dedenyee"><sub>GitHub</sub></a><br />
+      <a href="https://www.linkedin.com/in/vin%C3%ADcius-christovam/"><sub>LinkedIn</sub></a>
     </td>
-    <td align="center" valign="top" width="180">
-      <a href="https://github.com/isabellyyvitoria"><img src="https://github.com/isabellyyvitoria.png" width="100" height="100" alt="Isabelly"/></a><br />
-      <b>Isabelly</b><br />
+    <td align="center" valign="top" width="110">
+      <a href="https://github.com/isabellyyvitoria"><img src="https://github.com/isabellyyvitoria.png" width="80" height="80" alt="Isabelly"/></a><br />
+      <sub><b>Isabelly</b></sub><br />
       <sub>Firewall</sub><br />
-      <a href="https://github.com/isabellyyvitoria"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/isabellysvantos/"><sub>LinkedIn</sub></a>
-    </td>
-    <td align="center" valign="top" width="180">
-      <a href="https://github.com/gluane"><img src="https://github.com/gluane.png" width="100" height="100" alt="Luane"/></a><br />
-      <b>Luane</b><br />
-      <sub>Firewall</sub><br />
-      <a href="https://github.com/gluane"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/luane-gon%C3%A7alves-669bb9288/"><sub>LinkedIn</sub></a>
-    </td>
-    <td align="center" valign="top" width="180">
-      <a href="https://github.com/kaua-brito"><img src="https://github.com/kaua-brito.png" width="100" height="100" alt="Kaua Brito"/></a><br />
-      <b>Kaua Brito</b><br />
-      <sub>Switch &amp; IoT</sub><br />
-      <a href="https://github.com/kaua-brito"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/kaua-de-oliveira-brito-37a4b53b9/"><sub>LinkedIn</sub></a>
+      <a href="https://github.com/isabellyyvitoria"><sub>GitHub</sub></a><br />
+      <a href="https://www.linkedin.com/in/isabellysvantos/"><sub>LinkedIn</sub></a>
     </td>
   </tr>
 </table>
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="110">
+      <a href="https://github.com/gluane"><img src="https://github.com/gluane.png" width="80" height="80" alt="Luane"/></a><br />
+      <sub><b>Luane</b></sub><br />
+      <sub>Firewall</sub><br />
+      <a href="https://github.com/gluane"><sub>GitHub</sub></a><br />
+      <a href="https://www.linkedin.com/in/luane-gon%C3%A7alves-669bb9288/"><sub>LinkedIn</sub></a>
+    </td>
+    <td align="center" valign="top" width="110">
+      <a href="https://github.com/kaua-brito"><img src="https://github.com/kaua-brito.png" width="80" height="80" alt="Kaua Brito"/></a><br />
+      <sub><b>Kaua Brito</b></sub><br />
+      <sub>Switch &amp; IoT</sub><br />
+      <a href="https://github.com/kaua-brito"><sub>GitHub</sub></a><br />
+      <a href="https://www.linkedin.com/in/kaua-de-oliveira-brito-37a4b53b9/"><sub>LinkedIn</sub></a>
+    </td>
+  </tr>
+</table>
+
 ## Licença
 
 Distribuído sob a [licença MIT](LICENSE).
