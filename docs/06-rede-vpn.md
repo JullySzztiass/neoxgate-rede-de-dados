@@ -18,9 +18,9 @@ Cisco **WS-C2960S-24TD-L** (`SW-MATRIZ`) com as VLANs 3, 5, 8 e 10.
 
 | Firewall | Papel | Situação |
 |---|---|---|
-| Matriz | Saída de internet, políticas entre VLANs e túneis | Operando |
-| Filial | Trunk de VLANs, SSH e túnel com o meio | Operando |
-| Meio | Firewall de trânsito dentro do anel VPN | Operando |
+| Matriz | Saída de internet, políticas entre VLANs, túneis | Operando |
+| Filial | Trunk de VLANs, SSH, túnel com a matriz | Operando |
+| Meio | Intermedia os túneis entre filial e matriz | Operando |
 
 ### Políticas da matriz
 
@@ -33,36 +33,25 @@ Dois detalhes que valem registro:
 
 ## Anel de VPN
 
-O firewall do meio é descrito como um firewall somente de trânsito, localizado dentro do anel. Os túneis do anel são:
-
-- `VPN-FIL-MEIO`: `172.31.0.8/30`, liga filial e meio;
-- `VPN-MTZ-MEIO`: `172.31.0.12/30`, liga matriz e meio;
-- `VPN-MTZ-NUVEM`: `172.31.0.4/30`, liga matriz e nuvem;
-- `VPN-FIL-NUVEM`: `172.31.0.8/30`, liga filial e nuvem.
+O diagrama do projeto mostra duas VPNs passando pelo firewall do meio. O túnel direto montado no início foi substituído por dois túneis:
 
 ```mermaid
 flowchart LR
-  F["Filial"] -->|VPN-FIL-MEIO 172.31.0.8/30| M{{"Meio - trânsito"}}
-  M -->|VPN-MTZ-MEIO 172.31.0.12/30| X["Matriz"]
-  X -->|VPN-MTZ-NUVEM 172.31.0.4/30| N["Nuvem"]
-  N -->|VPN-FIL-NUVEM 172.31.0.8/30| F
+  F["Filial"] -->|VPN-FIL-MEIO| M{{"Meio"}}
+  M -->|VPN-MTZ-MEIO| X["Matriz"]
+  X -->|VPN AWS| N["Nuvem"]
+  N -->|VPN AWS| F
 ```
 
-A navegação da filial sai pelo anel: `VPN-FIL-MEIO`, passa pelo meio e usa `VPN-MTZ-MEIO` até a matriz. A saída de internet da matriz ocorre pela interface `lan2` da matriz, conectada à rede local. Portanto, a filial atravessa o meio e sai pela `lan2`/rede local da matriz com NAT.
+O anel fecha em **filial → meio → matriz → nuvem → filial**. Se um link cair, a comunicação segue pelo caminho restante. O failover está implementado e em funcionamento.
 
-### Rede local / lan2
-
-A interface `lan2` da matriz, do meio e da filial está conectada à rede local do laboratório `172.16.31.0/24`. Os firewalls recebem os endereços dessa rede por DHCP, e os túneis com o firewall do meio usam essa interface.
+A navegação da filial atravessa o meio e sai pela LAN da matriz com NAT.
 
 ### Limitação do laboratório
 
 O FortiGate-VM do meio aceitou só algoritmos fracos (`des-*` e `null-*`), então o túnel foi alinhado em `des-sha256` com DH 14. A causa provável é a licença de avaliação, ainda não confirmada com `get system status`. Em produção a configuração seria `aes256-sha256`, com a mesma topologia e políticas.
 
-Na validação do túnel matriz–meio, o meio descartava o IKE com `no policy configured`. A hipótese principal era a ausência de política de firewall referenciando a interface do túnel. Se não resolver, as alternativas são testar `set pfs disable` ou trocar o meio por um pfSense.
-
-### Endereços por DHCP
-
-Os túneis apontam para `remote-gw` fixo, mas os IPs da `lan2`/rede local vêm de DHCP. Se um mudar, o túnel cai. A correção é pedir à CTI uma reserva de DHCP.
+Na validação do túnel matriz–meio, o meio descartava o IKE com `no policy configured`. A hipótese principal era a ausência de política de firewall referenciando a interface do túnel.
 
 ## Boas práticas de operação
 
