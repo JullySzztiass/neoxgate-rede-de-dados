@@ -65,8 +65,18 @@ O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requ
 
 `VMware ESXi 8` · `Windows Server 2025` · `Debian 12` · `Active Directory` · `Apache + PHP` · `MariaDB` · `AWS RDS + CloudFormation` · `Mosquitto (MQTT)` · `rsyslog` · `Zabbix 7.0` · `FortiGate` · `FortiGate VM` · `Cisco 2960` · `VPN IPsec`
 
-## Equipe
+## Desenvolvedores/Contribuintes :octocat:
 
-**NeoxGate** · SENAI · Tutoria 2026
+| [<img src="https://github.com/JullySzztiass.png" width=115><br><sub>Jully Ferrari</sub>](https://github.com/JullySzztiass) | [<img src="https://github.com/Dedenyee.png" width=115><br><sub>Vinícius</sub>](https://github.com/Dedenyee) | [<img src="https://github.com/isabellyyvitoria.png" width=115><br><sub>Isabelly</sub>](https://github.com/isabellyyvitoria) | [<img src="https://github.com/gluane.png" width=115><br><sub>Luane</sub>](https://github.com/gluane) | [<img src="https://github.com/kaua-brito.png" width=115><br><sub>Kaua Brito</sub>](https://github.com/kaua-brito) |
+| :---: | :---: | :---: | :---: | :---: |
+| Documentação | Servidor | Firewall | Firewall | Switch & IoT |
 
-> Nenhuma senha, chave ou token é versionado neste repositório. Valores sensíveis aparecem como `<placeholder>`.
+---
+
+## Licença
+
+Distribuído sob a [licença MIT](LICENSE).
+
+Copyright :copyright: 2026 · Projeto Rede de Dados (SENAI e CTI)
+
+> Referência: [Preparação pré-projeto](https://miro.com/app/board/uXjVHhTdmiQ=/?share_link_id=182961988823)
