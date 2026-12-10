@@ -31,13 +31,6 @@ O arquivo `appclientes.conf` do Apache usa `Require ip` para aceitar só as **VL
 | Transporte | TLS obrigatório |
 | Endereço na VPC | `10.1.1.102:3306` |
 
-### Caminho dos dados
-
-```mermaid
-flowchart LR
-  U["Colaborador<br/>VLAN 5 ou 8"] -->|HTTPS| A["Apache + PHP<br/>10.0.3.20"]
-  A -->|"VPN · TLS · 3306"| R[("RDS MariaDB<br/>10.1.1.102")]
-```
 
 ### Migração
 
