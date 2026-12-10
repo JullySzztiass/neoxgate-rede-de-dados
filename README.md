@@ -67,14 +67,42 @@ O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requ
 
 ## Desenvolvedores/Contribuintes :octocat:
 
-## Desenvolvedores/Contribuintes :octocat:
-
-## Desenvolvedores/Contribuintes :octocat:
-
-| [<img src="https://github.com/JullySzztiass.png" width=115><br><sub>Jully Ferrari</sub>](https://github.com/JullySzztiass) | [<img src="https://github.com/Dedenyee.png" width=115><br><sub>Vinícius</sub>](https://github.com/Dedenyee) | [<img src="https://github.com/isabellyyvitoria.png" width=115><br><sub>Isabelly</sub>](https://github.com/isabellyyvitoria) | [<img src="https://github.com/gluane.png" width=115><br><sub>Luane</sub>](https://github.com/gluane) | [<img src="https://github.com/kaua-brito.png" width=115><br><sub>Kaua Brito</sub>](https://github.com/kaua-brito) |
-| :---: | :---: | :---: | :---: | :---: |
-| Documentação | Servidor | Firewall | Firewall | Switch & IoT |
-| [LinkedIn](https://www.linkedin.com/in/jullyzzsitas/) | [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-christovam/) | [LinkedIn](https://www.linkedin.com/in/isabellysvantos/) | [LinkedIn](https://www.linkedin.com/in/luane-gon%C3%A7alves-669bb9288/) | [LinkedIn](https://www.linkedin.com/in/kaua-de-oliveira-brito-37a4b53b9/) |
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="top" width="190">
+      <a href="https://github.com/JullySzztiass"><img src="https://github.com/JullySzztiass.png" width="110" height="110" alt="Jully Ferrari"/></a><br />
+      <b>Jully Ferrari</b><br />
+      <sub>Documentação</sub><br />
+      <a href="https://github.com/JullySzztiass"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/jullyzzsitas/"><sub>LinkedIn</sub></a>
+    </td>
+    <td align="center" valign="top" width="190">
+      <a href="https://github.com/Dedenyee"><img src="https://github.com/Dedenyee.png" width="110" height="110" alt="Vinícius"/></a><br />
+      <b>Vinícius</b><br />
+      <sub>Servidor</sub><br />
+      <a href="https://github.com/Dedenyee"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/vin%C3%ADcius-christovam/"><sub>LinkedIn</sub></a>
+    </td>
+    <td align="center" valign="top" width="190">
+      <a href="https://github.com/isabellyyvitoria"><img src="https://github.com/isabellyyvitoria.png" width="110" height="110" alt="Isabelly"/></a><br />
+      <b>Isabelly</b><br />
+      <sub>Firewall</sub><br />
+      <a href="https://github.com/isabellyyvitoria"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/isabellysvantos/"><sub>LinkedIn</sub></a>
+    </td>
+    <td align="center" valign="top" width="190">
+      <a href="https://github.com/gluane"><img src="https://github.com/gluane.png" width="110" height="110" alt="Luane"/></a><br />
+      <b>Luane</b><br />
+      <sub>Firewall</sub><br />
+      <a href="https://github.com/gluane"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/luane-gon%C3%A7alves-669bb9288/"><sub>LinkedIn</sub></a>
+    </td>
+    <td align="center" valign="top" width="190">
+      <a href="https://github.com/kaua-brito"><img src="https://github.com/kaua-brito.png" width="110" height="110" alt="Kaua Brito"/></a><br />
+      <b>Kaua Brito</b><br />
+      <sub>Switch &amp; IoT</sub><br />
+      <a href="https://github.com/kaua-brito"><sub>GitHub</sub></a> · <a href="https://www.linkedin.com/in/kaua-de-oliveira-brito-37a4b53b9/"><sub>LinkedIn</sub></a>
+    </td>
+  </tr>
+</table>
+</div>
 
 ---
 
