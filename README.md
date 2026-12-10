@@ -27,7 +27,7 @@ Este repositório é a documentação técnica da solução da equipe **NeoxGate
 ## Arquitetura
 
 <p align="center">
-  <img src="./imagens/topologia-inicial-cti.png" alt="Topologia inicial do projeto, definida pela CTI" width="100%" />
+  <img src=".docs/img/ctitopologia.png" alt="Topologia inicial do projeto, definida pela CTI" width="100%" />
   <br><sub>Topologia solicitada pela CTI</sub>
 </p>
 
