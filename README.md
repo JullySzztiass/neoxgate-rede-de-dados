@@ -54,7 +54,7 @@ O detalhamento de cada requisito está em [**Requisitos e status**](docs/01-requ
 | # | Documento | Para quem quer saber |
 |---|---|---|
 | 1 | [Requisitos e status](docs/01-requisitos.md) | O que o briefing pede e onde estamos |
-| 2 | [Topologia e endereçamento](docs/02-topologia-enderecamento.md) | VLANs, IPs, túneis VPN e quem acessa quem |
+| 2 | [Endereçamento](docs/02-topologia-enderecamento.md) | VLANs, IPs, túneis VPN e quem acessa quem |
 | 3 | [Servidores, ESXi e Active Directory](docs/03-servidores-ad.md) | Como o servidor físico e o domínio foram montados |
 | 4 | [Aplicação e banco na AWS](docs/04-aplicacao-banco-aws.md) | Cadastro de clientes, login, RDS e acesso por VLAN |
 | 5 | [Monitoramento e IoT](docs/05-monitoramento-iot.md) | Zabbix, Grafana, syslog, sensores e alarmes |
