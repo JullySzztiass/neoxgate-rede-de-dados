@@ -11,8 +11,7 @@
   <img src="https://img.shields.io/static/v1?label=IoT&message=Dispositivo%20Emulado&color=green&style=for-the-badge"/>
   <img src="https://img.shields.io/static/v1?label=Monitoramento&message=Zabbiz&color=darkred&style=for-the-badge"/>
   <img src="https://img.shields.io/static/v1?label=License&message=MIT&color=green&style=for-the-badge"/>
-  <img src="https://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&color=RED&style=for-the-badge"/>
-</p>
+  
 
 </div>
 
